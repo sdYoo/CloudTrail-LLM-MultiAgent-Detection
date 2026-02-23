@@ -1,0 +1,8 @@
+# CloudTrail Anomaly Detection
+# Python 3.9+ 권장
+
+pandas>=1.5.0
+pyarrow>=10.0.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+autogluon.tabular>=1.0.0

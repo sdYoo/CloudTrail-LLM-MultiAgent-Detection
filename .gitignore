@@ -1,0 +1,32 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# 환경/설정
+.env
+.env.*
+*.local
+
+# 데이터/모델 (용량·민감정보)
+*.parquet
+*.pkl
+*.model
+AutogluonModels/
+results/
+*.h5
+*.pth
+*.pt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/

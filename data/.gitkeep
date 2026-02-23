@@ -1,0 +1,5 @@
+# data/ 폴더 - CloudTrail parquet 파일을 여기에 배치하세요.
+# - cloudtrail_logs_merged.parquet
+# - cloudtrail_logs_train.parquet (splitData.py 실행 후 생성)
+# - cloudtrail_logs_test.parquet
+# - cloudtrail_anomaly_features.parquet (노트북 실행 후 생성)
